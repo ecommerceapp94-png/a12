@@ -1,0 +1,15 @@
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+.DS_Store
+expo-env.d.ts
+
+# IDE
+.idea/
+.vscode/
+
+# Env
+.env
+.env.local
