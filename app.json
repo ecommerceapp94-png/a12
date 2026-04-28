@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "DateX Ultra Pro Max",
+    "slug": "datex-ultra-pro-max",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": false,
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.datex.ultrapromax"
+    },
+    "android": {
+      "package": "com.datex.ultrapromax",
+      "adaptiveIcon": {
+        "backgroundColor": "#0f0f1a"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": []
+  }
+}
